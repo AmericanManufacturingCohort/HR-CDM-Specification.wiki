@@ -93,3 +93,49 @@ The EMPLOYEE table is a specialized table that has a tied association to the PER
 | location_id            | No        | Number, nominal | A foreign key to the geographic location in the LOCATION table, where the detailed address information is stored. | 
 | work_site_source_value | No        | String          | The identifier for the work site in the source data, stored as a data reference 
 
+#### 1.2.6 LOCATION Table
+
+| Column                | Required? | Data Type       | Description                                                                                                                    | 
+|-----------------------|-----------|-----------------|--------------------------------------------------------------------------------------------------------------------------------| 
+| location_id           | Yes       | Number, nominal | A unique identifier for each geographic location.                                                                              | 
+| address_1             | No        | String          | The address field 1, typically used for the street address, as it appears in the source data.                                  | 
+| address_2             | No        | String          | The address field 2, typically used for additional detail such as buildings, suites, floors, as it appears in the source data. | 
+| city                  | No        | String, nominal | The city name as it appears in the source data                                                                                 | 
+| state                 | No        | String, nominal | The state name as it appears in the source data.                                                                               | 
+| zip                   | No        | Number, nominal | The zip or postal code as it appears in the source data.                                                                       | 
+| county                | No        | String, nominal | The county name as it appears in the source data.                                                                              | 
+| location_source_value | No        | String          | The verbatim information that is used to uniquely identify the location as it appears in the source data.                      | 
+
+
+#### 1.2.7 SITE_EVENT Table
+
+| Column                       | Required? | Data Type       | Description                                                                      | 
+|------------------------------|-----------|-----------------|----------------------------------------------------------------------------------| 
+| site_event_id                | Yes       | Number, nominal | A unique identifier for each business event.                                     | 
+| work_site_id                 | Yes       | Number, nominal | A foreign key to the base information about the work site in the WORK_SITE table | 
+| year_of_event                | Yes       | Number, ordinal | The year of the site event, extracted from the event date.                       | 
+| month_of_event               | No        | Number, ordinal | The month of the site event, extracted from the event date.                      | 
+| day_of_event                 | No        | Number, ordinal | The day of the site event, extracted from the event date.                        | 
+| event_date                   | No        | Date            | The date of site event.                                                          | 
+| site_event_concept_id        | No        | Number, ordinal | The source code about the name of the work site                                  | 
+| site_event_source_value      | No        | String          | The source code about the operational business unit                              | 
+| site_event_source_concept_id | No        | String, ordinal | The source code about the status of the site  
+
+
+#### 1.2.8 LOGBOOK Table
+
+| Column                   | Required? | Data Type       | Description                                                                                                                           | 
+|--------------------------|-----------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------| 
+| logbook_id               | Yes       | Number, nominal | A unique identifier for each logbook record.                                                                                          | 
+| work_site_id             | Yes       | Number, nominal | A foreign key that refers to the work site in the WORK_SITE table, where the detailed information is stored.                          | 
+| site_event_id            | Yes       | Number, nominal | A foreign key that refers to the turnaround event in the SITE_EVENT table, where the detailed turnaround event information is stored. | 
+| year_of_record           | Yes       | Number, ordinal | The year of site’s record, extracted from the recording date                                                                          | 
+| month_of_record          | No        | Number, ordinal | The month of site’s record, extracted from the recording date                                                                         | 
+| day_of_record            | No        | Number, ordinal | The day of site’s record, extracted from the recording date                                                                           | 
+| record_date              | No        | Date            | The recording date about the work site.                                                                                               | 
+| site_name                | No        | String          | The source code about the name of the work site                                                                                       | 
+| site_owner               | No        | String          | The source code about the owner of the work site                                                                                      | 
+| site_type_concept_id     | No        | Number, ordinal | A foreign key that refers to a work site type concept in the HR Standardized Vocabulary.                                              | 
+| site_status_concept_id   | No        | Number, ordinal | A foreign key that refers to a unique site status concept in the HR Standardized Vocabulary.                                          | 
+| site_type_source_value   | No        | String          | The source code about the type of the work site (e.g., Plant, Office, etc)                                                            | 
+| site_status_source_value | No        | String          | The source code about the status of the site                                                                                          | 
