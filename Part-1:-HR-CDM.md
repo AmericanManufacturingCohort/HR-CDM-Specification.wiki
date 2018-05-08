@@ -4,7 +4,7 @@
 ## PART 1: HUMAN RESOURCES COMMON DATA MODEL (HR-CDM)
 ### 1.1 Introduction
 
-[ Image placeholder]
+
 
 ### 1.2 Standardized HR Data Tables
 #### 1.2.1 PERSON Table
