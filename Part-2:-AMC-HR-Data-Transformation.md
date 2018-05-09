@@ -1,5 +1,3 @@
-## PART 2: AMC DATA TRANSFORMATION
-
 ### 2.1 Data Mapping
 #### 2.1.1 PERSON Table
 
