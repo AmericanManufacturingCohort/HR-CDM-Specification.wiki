@@ -15,6 +15,10 @@ Plant-level tables
 * Plant-month table: [LOGBOOK Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/LOGBOOK)
 
 [Introduction to OHDSI OMOP](https://github.com/OHDSI/CommonDataModel/wiki)
+* [VISIT_OCCURENCE](https://github.com/OHDSI/CommonDataModel/wiki/VISIT_OCCURRENCE)  
+* [VISIT_DETAIL](https://github.com/OHDSI/CommonDataModel/wiki/VISIT_DETAIL)
+* [CONDITION_OCCURRENCE](https://github.com/OHDSI/CommonDataModel/wiki/CONDITION_OCCURRENCE)  
+* [PROCEDURE_OCCURRENCE](https://github.com/OHDSI/CommonDataModel/wiki/PROCEDURE_OCCURRENCE)  
 
 AMC Data Transformation
 * [Raw AMC Data](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Raw-AMC-Data)
