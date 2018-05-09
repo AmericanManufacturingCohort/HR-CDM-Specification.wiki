@@ -1,7 +1,4 @@
-# Human Resource Common Data Model (HR-CDM) Specification Document
-### Version 0.2.2
-
-## PART 2: AMC HR DATA TRANSFORMATION
+## PART 2: AMC DATA TRANSFORMATION
 
 ### 2.1 Data Mapping
 #### 2.1.1 PERSON Table
