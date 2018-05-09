@@ -1,7 +1,19 @@
 [CDM Technical Documentation](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/AMC-Human-Resources-Common-Data-Model) 
 
-[Introduction to HR-CDM](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Part-1:-HR-CDM)
-* [PERSON Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Person)  
+[Introduction to HR-CDM](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Part-1:-HR-CDM)  
+
+Employee-level tables
+* [PERSON Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/PERSON)  
+* [EMPLOYEE Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/EMPLOYEE) 
+* [HR_EVENT Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/HR_EVENT) 
+* Person-month table: [TRACK_RECORD Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/TRACK_RECORD) 
+
+Plant-level tables 
+* [WORK_SITE Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/WORK_SITE) 
+* [LOCATION Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/LOCATION)  
+* [SITE_EVENT Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/SITE_EVENT) 
+* Plant-month table: [LOGBOOK Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/LOGBOOK)
+
 
 [Part 2: AMC-HR Data Transformation](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Part-2:-AMC-HR-Data-Transformation)  
 
