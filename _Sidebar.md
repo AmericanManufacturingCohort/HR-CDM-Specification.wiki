@@ -1,7 +1,5 @@
 [Home](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki)
 
-[CDM Technical Documentation](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/AMC-Human-Resources-Common-Data-Model) 
-
 [Introduction to HR-CDM](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Part-1:-HR-CDM)  
 
 Employee-level tables
