@@ -15,7 +15,7 @@ Plant-level tables
 * Plant-month table: [LOGBOOK Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/LOGBOOK)
 
 
-[Part 2: AMC-HR Data Transformation](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Part-2:-AMC-HR-Data-Transformation)  
+[AMC-HR Data Transformation](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Part-2:-AMC-HR-Data-Transformation)  
 
 
   
