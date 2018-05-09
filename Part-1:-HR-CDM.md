@@ -1,5 +1,3 @@
-# Human Resource Common Data Model (HR-CDM) Specification Document
-### Version 0.2.2
 
 ## PART 1: HUMAN RESOURCES COMMON DATA MODEL (HR-CDM)
 ### 1.1 Introduction
