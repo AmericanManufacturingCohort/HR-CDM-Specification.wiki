@@ -22,7 +22,7 @@ Plant-level tables
 
 AMC Data Transformation
 * [Raw AMC Data](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Raw-AMC-Data)
-* [AMC-HR Data Transformation](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Part-2:-AMC-HR-Data-Transformation)
+* [AMC-HR Data Transformation](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/AMC-HR-Data-Transformation)
 * AMC-OMOP Data Transformation (TBD)
 
 
