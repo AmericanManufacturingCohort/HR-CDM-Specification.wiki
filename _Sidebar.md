@@ -21,7 +21,7 @@ Plant-level tables
 * [PROCEDURE_OCCURRENCE](https://github.com/OHDSI/CommonDataModel/wiki/PROCEDURE_OCCURRENCE)  
 
 AMC Data Transformation
-* [Raw AMC Data](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Raw-AMC-Data)
+* [Original AMC Contract Data](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/contractAMCData)
 * [AMC-HR Data Transformation](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/AMC-HR-Data-Transformation)
 * AMC-OMOP Data Transformation (TBD)
 
