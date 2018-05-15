@@ -1,4 +1,4 @@
-This table is a direct copy of the OMOP CDM Person data table. The PERSON table contains records that uniquely identify each patient in the source data who is time at-risk to have clinical observations recorded within the source systems.
+This table is a direct copy of the OMOP CDM Person data table. The PERSON table contains records that uniquely identify each patient in the source data who is time at-risk to have any observations recorded within the source systems.
 
 | Column                      | Required? | Data Type       | Description                                                                                           | 
 |-----------------------------|-----------|-----------------|-------------------------------------------------------------------------------------------------------| 
