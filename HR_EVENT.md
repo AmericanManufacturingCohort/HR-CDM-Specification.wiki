@@ -1,3 +1,5 @@
+This table records employee-level information on events or states relevant to human resources. They include employment status such as active employment, leave of absence, termination, retirement, etc. 
+Each person-event is tied to the date of entry into the human resources system.
 
 | Column                     | Required? | Data Type       | Description                                                                                       | 
 |----------------------------|-----------|-----------------|---------------------------------------------------------------------------------------------------| 
