@@ -1,3 +1,4 @@
+This table contains information about plant-level events (i.e.: acquisition, sale, curtailment, etc.)
 
 | Column                       | Required? | Data Type       | Description                                                                      | 
 |------------------------------|-----------|-----------------|----------------------------------------------------------------------------------| 
