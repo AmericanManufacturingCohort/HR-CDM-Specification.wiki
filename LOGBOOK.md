@@ -15,3 +15,6 @@ This plant-year table contains one row per year per work site and describes owne
 | site_status_concept_id   | No        | Number, ordinal | A foreign key that refers to a unique site status concept in the HR Standardized Vocabulary.                                          | 
 | site_type_source_value   | No        | String          | The source code about the type of the work site (e.g., Plant, Office, etc)                                                            | 
 | site_status_source_value | No        | String          | The source code about the status of the site                                                                                          | 
+
+## Notes:
+* Years for which no data is entered take on data from last entry.
