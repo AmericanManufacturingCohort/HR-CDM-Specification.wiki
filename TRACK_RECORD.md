@@ -1,6 +1,5 @@
-This person-month table describes HR-events for a given employee on a monthly basis. As such, each employee is represented by twelve rows in the table. 
-For individuals, who may have two events within the same month, a hierarchy of events - or "trumping logic" is applied: 
-LTD > STD > Terminate > Retire > FMLA > Work > LOA > Unhired
+This person-month table describes HR-events for a given employee on a monthly basis. As such, each employee is represented by twelve rows in the table.   
+
 
 
 | Column                               | Required? | Data Type       | Description                                                                                                                                                                 | 
@@ -30,3 +29,9 @@ LTD > STD > Terminate > Retire > FMLA > Work > LOA > Unhired
 | department_source_value              | No        | String          | The source code for the department name as it appears in the source data.                                                                                                   | 
 | department_source_concept_id         | No        | String, nominal | A foreign key to the department concept used in the source data.                                                                                                            | 
 | annual_salary                        | No        | Number, ratio   | The amount of salary that an employee received every year.                                                                                                                  | 
+
+
+## Notes:  
+* For individuals, who may have two events within the same month, a hierarchy of events - or "trumping logic" is applied: 
+* LTD > STD > Terminate > Retire > FMLA > Work > LOA > Unhired  
+Months for which no data is entered take on data from last entry. 
