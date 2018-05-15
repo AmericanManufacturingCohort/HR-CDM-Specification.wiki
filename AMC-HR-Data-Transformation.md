@@ -57,7 +57,7 @@
 | job_source_value                     | jobtitle                         | --                              | 
 | job_source_concept_id                | (not applicable)                 | AMC Job Vocabulary              | 
 | employment_status_source_ value      | empstats                         | --                              | 
-| employment_status_source_ concept_id | (not applicable)                 | AMC Action Vocabulary           | 
+| employment_status_source_ concept_id | (not applicable)                 | AMC Action Vocabulary (internally developed by consortium)          | 
 | employment_type_source_              | emptype                          | --                              | 
 | value                                |                                  |                                 | 
 | employment_type_source_              | (not applicable)                 | AMC Action Vocabulary           | 
