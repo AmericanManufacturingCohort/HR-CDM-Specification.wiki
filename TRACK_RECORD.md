@@ -1,3 +1,7 @@
+This person-month table describes HR-events for a given employee on a monthly basis. As such, each employee is represented by twelve rows in the table. 
+For individuals, who may have two events within the same month, a hierarchy of events - or "trumping logic" is applied: 
+LTD > STD > Terminate > Retire > FMLA > Work > LOA > Unhired
+
 
 | Column                               | Required? | Data Type       | Description                                                                                                                                                                 | 
 |--------------------------------------|-----------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------| 
