@@ -1,3 +1,5 @@
+The Work_Site table contains all unique work sites in a given company. 
+
 
 | Column                 | Required? | Data Type       | Description                                                                                                       | 
 |------------------------|-----------|-----------------|-------------------------------------------------------------------------------------------------------------------| 
