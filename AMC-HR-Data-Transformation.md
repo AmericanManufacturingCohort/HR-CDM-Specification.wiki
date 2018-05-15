@@ -1,4 +1,9 @@
 ### 2.1 Data Mapping
+
+![](https://github.com/AmericanManufacturingCohort/AMC-CDM/blob/master/HR-CDM%20Tables.png)
+
+
+
 #### 2.1.1 PERSON Table
 
 | Column                      | Source Column in AMC Tables       | External Source               | 
