@@ -1,3 +1,4 @@
+This plant-year table contains one row per year per work site and describes ownership status of the work site for that year. 
 
 | Column                   | Required? | Data Type       | Description                                                                                                                           | 
 |--------------------------|-----------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------| 
