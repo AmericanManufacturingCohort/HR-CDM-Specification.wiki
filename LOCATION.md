@@ -1,3 +1,4 @@
+This table contains information on the physical location of each work site. 
 
 | Column                | Required? | Data Type       | Description                                                                                                                    | 
 |-----------------------|-----------|-----------------|--------------------------------------------------------------------------------------------------------------------------------| 
