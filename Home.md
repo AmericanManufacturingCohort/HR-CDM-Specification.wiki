@@ -1,38 +1,24 @@
-_**American Manufacturing Cohort Common Data Model v1 Specifications**_
-
+***AMC Human Resources Common Data Model (HR-CDM) v1.0 Specifications***
 
 _Authors: Josef Hardi, Valerie Meausoone_  
-_May 8th 2018_
+_14 January 2019_
 
-Welcome to the American Manufacturing Cohort Common Data Model wiki! 
+Welcome to the AMC Human Resources Common Data Model wiki! This wiki houses all the documentation for the latest version as well as changes added with each release. You can navigate the pages using the table of contents below or the links at the sidebar to the right.
 
 # Table of Contents
-[Home](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki)
 
-[Introduction to HR-CDM](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Part-1:-HR-CDM)  
+**[Home](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Home)**
 
-Employee-level tables
-* [PERSON Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/PERSON)  
-* [EMPLOYEE Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/EMPLOYEE) 
-* [HR_EVENT Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/HR_EVENT) 
-* Person-month table: [TRACK_RECORD Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/TRACK_RECORD) 
+**[License](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/License)**
 
-Plant-level tables 
-* [WORK_SITE Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/WORK_SITE) 
-* [LOCATION Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/LOCATION)  
-* [SITE_EVENT Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/SITE_EVENT) 
-* Plant-month table: [LOGBOOK Table](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/LOGBOOK)
+**[Background](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Background)**
 
-[Introduction to OHDSI OMOP](https://github.com/OHDSI/CommonDataModel/wiki)
-* [VISIT_OCCURENCE](https://github.com/OHDSI/CommonDataModel/wiki/VISIT_OCCURRENCE)  
-* [VISIT_DETAIL](https://github.com/OHDSI/CommonDataModel/wiki/VISIT_DETAIL)
-* [CONDITION_OCCURRENCE](https://github.com/OHDSI/CommonDataModel/wiki/CONDITION_OCCURRENCE)  
-* [PROCEDURE_OCCURRENCE](https://github.com/OHDSI/CommonDataModel/wiki/PROCEDURE_OCCURRENCE)  
-
-AMC Data Transformation
-* [Raw AMC Data](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Raw-AMC-Data)
-* [AMC-HR Data Transformation](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Part-2:-AMC-HR-Data-Transformation)
-* AMC-OMOP Data Transformation (TBD)
-
-
-  
+**[Standardized Human Resources Tables](https://github.com/OHDSI/CommonDataModel/wiki/Standardized-Human-Resources-Tables)**
+* [PERSON](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/PERSON)
+* [EMPLOYEE](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/EMPLOYEE)
+* [HR_EVENT](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/HR_EVENT)
+* [EMPLOYMENT_RECORD](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/EMPLOYMENT_RECORD)
+* [WORK_SITE](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/WORK_SITE)
+* [LOCATION](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/LOCATION)
+* [SITE_EVENT](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/SITE_EVENT)
+* [SITE_HISTORY](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/SITE_HISTORY)
