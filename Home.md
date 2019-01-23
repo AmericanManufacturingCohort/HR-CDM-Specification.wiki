@@ -13,7 +13,7 @@ Welcome to the AMC Human Resources Common Data Model wiki! This wiki houses all 
 
 **[Background](https://github.com/AmericanManufacturingCohort/AMC-CDM/wiki/Background)**
 
-**[Standardized Human Resources Tahttps://github.com/AmericanManufacturingCohort/HR-CDM-Specification/wiki/Standardized-Human-Resources-Tables)**
+**[Standardized Human Resources Tables](https://github.com/AmericanManufacturingCohort/HR-CDM-Specification/wiki/Standardized-Human-Resources-Tables)**
 * [PERSON](https://github.com/AmericanManufacturingCohort/HR-CDM-Specification/wiki/PERSON)
 * [EMPLOYEE](https://github.com/AmericanManufacturingCohort/HR-CDM-Specification/wiki/EMPLOYEE)
 * [HR_EVENT](https://github.com/AmericanManufacturingCohort/HR-CDM-Specification/wiki/HR_EVENT)
