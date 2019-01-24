@@ -9,4 +9,4 @@
 
 These tables constitute the core schema of the HR events that occurred longitudinally during a period of time for each employee. Below provides an entity-relationship diagram highlighting the tables within the Standardized Human Resources Data portion of the AMC Common Data Model:
 
-!["HR-CDM Data Model"](../_Images/hr-cdm-data-model.png)
+!["HR-CDM Data Model"](https://github.com/AmericanManufacturingCohort/HR-CDM-Specification/wiki/_Images/hr-cdm-data-model.png)
