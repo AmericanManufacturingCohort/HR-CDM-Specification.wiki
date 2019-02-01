@@ -1,4 +1,4 @@
-The EMPLOYEMENT_RECORD table stores records of employment history that occurred as a result of observing an HR event. This table has a one-to-one relationship with the HR_EVENT table by  passing a specific date and an employee ID.
+The EMPLOYMENT_RECORD table stores records of employment history that occurred as a result of observing an HR event. This table has a one-to-one relationship with the HR_EVENT table by  passing a specific date and an employee ID.
 
 Field|Required|Type|Description
 :---------------------------|:--------:|:------------:|:-----------------------------------------------
