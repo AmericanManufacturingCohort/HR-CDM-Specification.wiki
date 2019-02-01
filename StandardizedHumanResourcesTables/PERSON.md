@@ -13,10 +13,10 @@ Field|Required|Type|Description
 |location_id|No|Number, nominal|A foreign key to the place of residency for the person in the LOCATION table.|
 |provider_id|No|Number, nominal|A foreign key to the primary care provider the person is seeing in the PROVIDER table.|
 |care_site_id|No|Number, nominal|A foreign key to the site of primary care in the CARE_SITE table.|
-|person_source_value|No|String, nominal|A key derived from the person identifier in the source data.|
-|gender_source_value|No|String, nominal|The source code for the gender of the person as it appears in the source data.|
-|gender_source_concept_id|No|Number, nominal|A foreign key to the gender concept used in the source data.|
-|race_source_value|No|String, nominal|The source code for the race of the person as it appears in the source data.|
-|race_source_concept_id|No|Number, nominal|A foreign key to the race concept used in the source data.|
-|ethnicity_source_value|No|String, nominal|The foreign key to the ethnicity of the person as it appears in the source data.|
-|ethnicity_source_concept_id|No|Number, nominal|A foreign key to the ethnicity concept used in the source data.|
+|person_source_value|No|String|A key derived from the person identifier in the source data.|
+|gender_source_value|No|String|The source code for the gender of the person as it appears in the source data.|
+|gender_source_concept_id|No|String|A foreign key to the gender concept used in the source data.|
+|race_source_value|No|String|The source code for the race of the person as it appears in the source data.|
+|race_source_concept_id|No|String|A foreign key to the race concept used in the source data.|
+|ethnicity_source_value|No|String|The foreign key to the ethnicity of the person as it appears in the source data.|
+|ethnicity_source_concept_id|No|String|A foreign key to the ethnicity concept used in the source data.|
